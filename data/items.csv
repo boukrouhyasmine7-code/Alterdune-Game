@@ -1,0 +1,5 @@
+name;type;value;quantity
+Potion;HEAL;15;3
+Snack;HEAL;8;5
+SuperPotion;HEAL;30;1
+DuneBerry;HEAL;5;4
